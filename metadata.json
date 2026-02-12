@@ -1,0 +1,5 @@
+{
+  "name": "Smart Career Navigator",
+  "description": "An AI-powered career roadmap generator for students from 10th class onwards, providing structured JSON-based career paths with multilingual support and PDF exports.",
+  "requestFramePermissions": []
+}
